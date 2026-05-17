@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilal Dareme | Game Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="cursor-glow"></div>
+  <div class="grid-overlay"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/music/solarflex-background-music-515493.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" title="Toggle Music">
+    <i class="fas fa-music"></i>
+  </button>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-bracket">&lt;/&gt;</span>
+        <span class="logo-text">GAMEDEV</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#contact" class="btn-primary btn-small">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <div class="particles" id="particles"></div>
+    <div class="fog-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting glow-text" data-text="Hello, I'm">Hello, I'm</p>
+        <h1 class="hero-name">Bilal <span class="highlight">Dareme</span></h1>
+        <p class="hero-title">Game Developer <span class="emoji-game">🎮</span></p>
+        <p class="hero-desc">I design and develop immersive games<br>with engaging gameplay and stunning visuals.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary pulse-glow">View My Work</a>
+          <a href="#" class="btn-secondary">Download CV <i class="fas fa-download"></i></a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/daremebilal-cell" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/bilal-dareme-460944360/" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:daremebilal@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://x.com/DaremOx8364" target="_blank" class="social-icon" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-icon" title="Game Jams">
+            <svg class="gamepad-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 6H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2l1-3h14l1 3h2a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z"/>
+              <circle cx="7" cy="12" r="1"/><circle cx="15" cy="10" r="1"/><circle cx="15" cy="14" r="1"/><circle cx="11" cy="12" r="1"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-engines">
+          <span class="engine-badge"><img src="assets/icons/unity.svg" alt="Unity"> Unity</span>
+          <span class="engine-badge"><img src="assets/icons/unrealengine.svg" alt="Unreal"> Unreal</span>
+          <span class="engine-badge"><img src="assets/icons/godot.svg" alt="Godot"> Godot</span>
+          <span class="engine-badge"><img src="assets/icons/blender.svg" alt="Blender"> Blender</span>
+          <span class="engine-badge"><img src="assets/icons/git.svg" alt="Git"> Git</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <div class="hero-character">
+            <div class="character-glow"></div>
+            <div class="character-image-wrapper">
+              <img src="assets/images/profile-RemvBG.png" alt="Bilal Dareme" class="hero-profile-image">
+              <div class="sword-glow"></div>
+            </div>
+            <div class="character-circles">
+              <div class="circle c1"></div>
+              <div class="circle c2"></div>
+              <div class="circle c3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title glow-text" data-text="I Create Games People Love To Play">I Create Games People Love To Play</h2>
+      <div class="about-container">
+        <div class="about-text">
+          <p>I'm a passionate game developer from Morocco with a love for creating immersive worlds and engaging gameplay experiences. From concept to completion, I pour my creativity and technical skills into every project.</p>
+          <p>I specialize in game development across PC, Android, and Web — always optimizing for performance without sacrificing visual quality. Every line of code brings me closer to building something unforgettable.</p>
+          <div class="experience-info">
+            <div class="exp-item"><i class="fas fa-calendar-alt"></i> 1+ Year Experience</div>
+            <div class="exp-item"><i class="fas fa-gamepad"></i> 5+ Projects Completed</div>
+          </div>
+          <a href="#" class="btn-secondary">Download CV <i class="fas fa-download"></i></a>
+        </div>
+        <div class="about-artwork">
+          <div class="holographic-frame profile-frame">
+            <div class="frame-border"></div>
+            <div class="profile-image-wrapper">
+              <img src="assets/images/profile.jpg" alt="Bilal Dareme" class="profile-image">
+              <div class="profile-placeholder">
+                <i class="fas fa-user"></i>
+              </div>
+            </div>
+            <div class="holographic-glow"></div>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+            <div class="stat-number" data-target="1">0</div>
+            <div class="stat-label">Year Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+            <div class="stat-number" data-target="20">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-heart"></i></div>
+            <div class="stat-number" data-target="100">0</div>
+            <div class="stat-label">% Passion</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title">Games I've Worked On</h2>
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pc">PC Games</button>
+        <button class="filter-btn" data-filter="mobile">Mobile Games</button>
+        <button class="filter-btn" data-filter="web">Web Games</button>
+      </div>
+      <div class="project-grid">
+        <div class="project-card" data-category="pc">
+          <div class="project-preview" style="--accent: #a855f7;">
+            <div class="preview-bg">
+              <div class="preview-grid"></div>
+              <svg class="preview-icon" viewBox="0 0 80 80" fill="none">
+                <rect x="10" y="15" width="60" height="50" rx="5" stroke="#a855f7" stroke-width="2" fill="none"/>
+                <circle cx="40" cy="40" r="12" stroke="#a855f7" stroke-width="1.5" fill="none"/>
+                <path d="M30 65 l10-10 h0 l10 10" stroke="#a855f7" stroke-width="1.5"/>
+                <circle cx="40" cy="35" r="3" fill="#a855f7" opacity="0.6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type pc-badge"><i class="fas fa-desktop"></i> PC Game</span>
+            <h3>Shadow Realms</h3>
+            <p>Action RPG game with open world, missions, and boss battles.</p>
+            <div class="project-tech">
+              <span><img src="assets/icons/unity.svg" alt="Unity"> Unity</span>
+              <span><img src="assets/icons/git.svg" alt="C#"> C#</span>
+              <span><img src="assets/icons/blender.svg" alt="Blender"> Blender</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="mobile">
+          <div class="project-preview" style="--accent: #2dd4bf;">
+            <div class="preview-bg">
+              <div class="preview-grid"></div>
+              <svg class="preview-icon" viewBox="0 0 80 80" fill="none">
+                <rect x="20" y="5" width="40" height="70" rx="6" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+                <rect x="30" y="15" width="20" height="35" rx="2" fill="#2dd4bf" opacity="0.15"/>
+                <circle cx="40" cy="62" r="4" stroke="#2dd4bf" stroke-width="1.5" fill="none"/>
+                <line x1="30" y1="12" x2="50" y2="12" stroke="#2dd4bf" stroke-width="1"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type mobile-badge"><i class="fas fa-mobile-alt"></i> Mobile Game</span>
+            <h3>Pixel Adventure</h3>
+            <p>2D platformer with unique levels, pixel-art style, and challenging characters.</p>
+            <div class="project-tech">
+              <span><img src="assets/icons/unity.svg" alt="Unity"> Unity</span>
+              <span><img src="assets/icons/git.svg" alt="C#"> C#</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-category="web">
+          <div class="project-preview" style="--accent: #f59e0b;">
+            <div class="preview-bg">
+              <div class="preview-grid"></div>
+              <svg class="preview-icon" viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="25" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <path d="M25 40 l10-10 l10 10 l-10 10 z" fill="#f59e0b" opacity="0.2"/>
+                <circle cx="40" cy="30" r="3" fill="#f59e0b" opacity="0.6"/>
+                <path d="M35 50 l5-20 l5 20" stroke="#f59e0b" stroke-width="1.5"/>
+                <line x1="20" y1="40" x2="60" y2="40" stroke="#f59e0b" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type web-badge"><i class="fas fa-globe"></i> Web Game</span>
+            <h3>Galactic Shooter</h3>
+            <p>Space shooter game built with JavaScript and Three.js for WebGL.</p>
+            <div class="project-tech">
+              <span><i class="fab fa-js"></i> JavaScript</span>
+              <span><i class="fas fa-cube"></i> Three.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills &amp; Tools</h2>
+      <div class="skills-container">
+        <div class="skill-bars">
+          <h3 class="skills-subtitle"><i class="fas fa-code"></i> Game Development</h3>
+          <div class="skill-item" data-level="81">
+            <div class="skill-header">
+              <span><img src="assets/icons/unity.svg" alt="Unity" class="skill-icon-img"> Unity</span>
+              <span class="skill-percent">81%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="65">
+            <div class="skill-header">
+              <span><i class="fas fa-code"></i> C#</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="43">
+            <div class="skill-header">
+              <span><img src="assets/icons/unrealengine.svg" alt="Unreal" class="skill-icon-img"> Unreal Engine</span>
+              <span class="skill-percent">43%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="54">
+            <div class="skill-header">
+              <span><img src="assets/icons/blender.svg" alt="Blender" class="skill-icon-img"> Blender</span>
+              <span class="skill-percent">54%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="85">
+            <div class="skill-header">
+              <span><i class="fas fa-puzzle-piece"></i> Game Design</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-header">
+              <span><i class="fas fa-layer-group"></i> Level Design</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <h3 class="skills-subtitle"><i class="fas fa-wrench"></i> Tools &amp; Technologies</h3>
+          <div class="tools-icons">
+            <div class="tool-item"><img src="assets/icons/unity.svg" alt="Unity"><span>Unity</span></div>
+            <div class="tool-item"><img src="assets/icons/unrealengine.svg" alt="Unreal"><span>Unreal</span></div>
+            <div class="tool-item"><img src="assets/icons/godot.svg" alt="Godot"><span>Godot</span></div>
+            <div class="tool-item"><i class="fas fa-code tool-fa-icon"></i><span>C#</span></div>
+            <div class="tool-item"><img src="assets/icons/blender.svg" alt="Blender"><span>Blender</span></div>
+            <div class="tool-item"><img src="assets/icons/git.svg" alt="Git"><span>Git</span></div>
+            <div class="tool-item"><i class="fas fa-code tool-fa-icon"></i><span>VS Code</span></div>
+            <div class="tool-item"><i class="fas fa-paint-brush tool-fa-icon"></i><span>Photoshop</span></div>
+            <div class="tool-item"><img src="assets/icons/audacity.svg" alt="Audacity"><span>Audacity</span></div>
+            <div class="tool-item"><img src="assets/icons/figma.svg" alt="Figma"><span>Figma</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title glow-text" data-text="Let's Build Something Amazing Together!">Let's Build Something Amazing Together!</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <p class="contact-desc">I'm currently available for freelance work and collaborations. If you have a project in mind, let's talk!</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div><h4>Email</h4><p>daremebilal@gmail.com</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div><h4>Phone</h4><p>+212 772445690</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><h4>Location</h4><p>Morocco</p></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div><h4>Response Time</h4><p>Within 24 hours</p></div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/daremebilal-cell" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://x.com/DaremOx8364" target="_blank" class="social-icon" title="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/bilal-dareme-460944360/" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:daremebilal@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <span class="form-highlight"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            <span class="form-highlight"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+            <span class="form-highlight"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            <span class="form-highlight"></span>
+          </div>
+          <button type="submit" class="btn-primary pulse-glow">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;/&gt;</span>
+        <span class="logo-text">GAMEDEV</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Bilal Dareme. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <span class="footer-divider">|</span>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
